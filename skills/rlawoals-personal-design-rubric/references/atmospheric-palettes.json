@@ -1,0 +1,194 @@
+[
+  {
+    "id": "sunrise",
+    "label": "Sunrise",
+    "scheme": "light",
+    "stops": [
+      "#FEE2CE",
+      "#FDD2C7",
+      "#FCA3A4",
+      "#E78DA5"
+    ],
+    "accent": "#FCA3A4"
+  },
+  {
+    "id": "cloud-line",
+    "label": "Cloud Line",
+    "scheme": "light",
+    "stops": [
+      "#B7E3FB",
+      "#ABE0FD",
+      "#B7CAFA",
+      "#E4C3EA"
+    ],
+    "accent": "#B7CAFA"
+  },
+  {
+    "id": "cruising",
+    "label": "Cruising",
+    "scheme": "light",
+    "stops": [
+      "#64C5FC",
+      "#59BEFD",
+      "#4B9EF4",
+      "#3A86EB"
+    ],
+    "accent": "#4B9EF4"
+  },
+  {
+    "id": "stratosphere",
+    "label": "Stratosphere",
+    "scheme": "dark",
+    "stops": [
+      "#6F96F0",
+      "#628DEC",
+      "#626ACE",
+      "#4854B7"
+    ],
+    "accent": "#626ACE"
+  },
+  {
+    "id": "karman-line",
+    "label": "Karman Line",
+    "scheme": "dark",
+    "stops": [
+      "#21569E",
+      "#174A8D",
+      "#123E82",
+      "#0D306F"
+    ],
+    "accent": "#123E82"
+  },
+  {
+    "id": "low-orbit",
+    "label": "Low Orbit",
+    "scheme": "dark",
+    "stops": [
+      "#1C458E",
+      "#113B7D",
+      "#102C6A",
+      "#0E235E"
+    ],
+    "accent": "#102C6A"
+  },
+  {
+    "id": "pleiades",
+    "label": "Pleiades",
+    "scheme": "dark",
+    "stops": [
+      "#443784",
+      "#322B71",
+      "#252266",
+      "#1C1B5A"
+    ],
+    "accent": "#252266"
+  },
+  {
+    "id": "andromeda",
+    "label": "Andromeda",
+    "scheme": "dark",
+    "stops": [
+      "#283167",
+      "#19234F",
+      "#0A1845",
+      "#061242"
+    ],
+    "accent": "#0A1845"
+  },
+  {
+    "id": "pale-dawn-mist",
+    "label": "Pale Dawn Mist",
+    "scheme": "dark",
+    "stops": [
+      "#4A4349",
+      "#7C6E75",
+      "#B8A5AC",
+      "#2A2529"
+    ],
+    "accent": "#B8A5AC"
+  },
+  {
+    "id": "drifting-petal-light",
+    "label": "Drifting Petal Light",
+    "scheme": "dark",
+    "stops": [
+      "#5B4D5E",
+      "#A67C8E",
+      "#E6BFC7",
+      "#362B35"
+    ],
+    "accent": "#E6BFC7"
+  },
+  {
+    "id": "young-tea",
+    "label": "Young Tea & Sunlight",
+    "scheme": "dark",
+    "stops": [
+      "#264234",
+      "#557D4C",
+      "#9AB85E",
+      "#19291E"
+    ],
+    "accent": "#9AB85E"
+  },
+  {
+    "id": "clear-morning-cyan",
+    "label": "Clear Morning Cyan",
+    "scheme": "dark",
+    "stops": [
+      "#123F52",
+      "#24778F",
+      "#65B8C9",
+      "#0D2632"
+    ],
+    "accent": "#65B8C9"
+  },
+  {
+    "id": "lapis-zenith",
+    "label": "Lapis Zenith",
+    "scheme": "dark",
+    "stops": [
+      "#091336",
+      "#162E75",
+      "#2B56B5",
+      "#070D22"
+    ],
+    "accent": "#2B56B5"
+  },
+  {
+    "id": "wisteria-twilight",
+    "label": "Wisteria Twilight",
+    "scheme": "dark",
+    "stops": [
+      "#2A2246",
+      "#5B4A8A",
+      "#9E8AC7",
+      "#19152B"
+    ],
+    "accent": "#9E8AC7"
+  },
+  {
+    "id": "osmanthus-gold",
+    "label": "Osmanthus Gold",
+    "scheme": "dark",
+    "stops": [
+      "#3D291C",
+      "#8C582B",
+      "#D9953B",
+      "#21160E"
+    ],
+    "accent": "#D9953B"
+  },
+  {
+    "id": "madder-crimson-dusk",
+    "label": "Madder Crimson Dusk",
+    "scheme": "dark",
+    "stops": [
+      "#291522",
+      "#6E2634",
+      "#B83B38",
+      "#170C12"
+    ],
+    "accent": "#B83B38"
+  }
+]

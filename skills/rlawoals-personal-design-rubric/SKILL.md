@@ -28,6 +28,10 @@ Preferences explicitly established during Patchwise design exploration:
 Exact optional preset and layout numbers: [Midnight Navy + Muted Slate](references/midnight-navy-muted-slate.md).
 Project-specific reusable prompt: [Project design brief](references/project-design-brief.md).
 
+## Atmospheric portfolio reference
+
+For the user's supplied sky/seasonal palette sheets, Atlas-inspired navigation, factual portfolio copy, and restrained live motion, read [Atmospheric portfolio direction](references/atmospheric-portfolio.md). Exact color stops: [Atmospheric palettes](references/atmospheric-palettes.json). Source attachment links: [Reference sources](references/reference-sources.json).
+
 ## Design workflow
 
 ### 1. Define the task and information hierarchy
