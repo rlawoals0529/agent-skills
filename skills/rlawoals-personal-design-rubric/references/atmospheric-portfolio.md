@@ -34,6 +34,14 @@ reference-sources.json records all twenty supplied attachment references, includ
 | Penpot MCP | Editable design canvas and prototyping | Free and open MCP; account or local deployment setup required | https://help.penpot.app/mcp/ |
 | Paper | HTML/CSS design canvas | Free tier: 100 MCP calls/week; desktop app required for MCP | https://paper.design/pricing |
 | Figma | Shared editable design reference | Starter has limited monthly MCP reads; account connection required | https://developers.figma.com/docs/figma-mcp-server/plans-access-and-permissions/ |
+| Google Stitch | AI UI exploration and screen-to-code handoff | Official extension documents the MCP as free; Google sign-in and supported authentication required | https://github.com/gemini-cli-extensions/stitch |
 | Higgsfield | Generated artwork, product motion, and marketing video | Free signup is limited, no recurring free credit allowance; verify output-use rights and MCP-specific costs | https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include |
 
 No tool in this table is automatically connected or installed by saving this reference.
+
+## Inspiration sites
+
+- https://www.lapa.ninja/category/portfolio/ — portfolio layouts, typography, and transition examples, with a free browsing catalog.
+- https://www.awwwards.com/websites/portfolio/ — curated portfolio examples; not a component license or a reason to copy branding.
+
+MCP availability does not prove a tool is connected to the active chat. The current portfolio uses native TypeScript and CSS; it does not require a React migration to use accessible control and motion principles from component documentation. Higgsfield is best evaluated for optional generated artwork and short motion assets. It is not the source of semantic HTML, interaction state, responsive layout, or keyboard behavior.
